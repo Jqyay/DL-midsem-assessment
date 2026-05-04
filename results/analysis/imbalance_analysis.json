@@ -1,0 +1,35 @@
+{
+  "train": {
+    "distribution": {
+      "Roti Canai": 91,
+      "Nasi Lemak": 114,
+      "Teh Tarik": 83,
+      "Durian": 95,
+      "Char Kuay Teow": 95,
+      "Hokkien Mee": 100
+    },
+    "imbalance_ratio": 1.3734939759036144
+  },
+  "val": {
+    "distribution": {
+      "Roti Canai": 19,
+      "Nasi Lemak": 24,
+      "Teh Tarik": 18,
+      "Durian": 21,
+      "Char Kuay Teow": 20,
+      "Hokkien Mee": 22
+    },
+    "imbalance_ratio": 1.3333333333333333
+  },
+  "test": {
+    "distribution": {
+      "Roti Canai": 19,
+      "Nasi Lemak": 24,
+      "Teh Tarik": 18,
+      "Durian": 21,
+      "Char Kuay Teow": 20,
+      "Hokkien Mee": 22
+    },
+    "imbalance_ratio": 1.3333333333333333
+  }
+}

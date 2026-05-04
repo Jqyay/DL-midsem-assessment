@@ -1,0 +1,181 @@
+{
+  "model_name": "Custom CNN",
+  "architecture_report": {
+    "model_name": "MalaysianProductCNN",
+    "input_size": 224,
+    "num_classes": 6,
+    "blocks": [
+      {
+        "name": "Block 1",
+        "input_channels": 3,
+        "output_channels": 64,
+        "spatial_reduction": 2,
+        "feature_map_sizes": {
+          "input": 224,
+          "output": 112
+        },
+        "parameters": 1856,
+        "layer_details": [
+          {
+            "type": "Conv2d",
+            "in_channels": 3,
+            "out_channels": 64,
+            "kernel_size": 3,
+            "padding": 1,
+            "parameters": 1728
+          },
+          {
+            "type": "BatchNorm2d",
+            "num_features": 64,
+            "parameters": 128
+          },
+          {
+            "type": "ReLU"
+          },
+          {
+            "type": "MaxPool2d",
+            "kernel_size": 2,
+            "stride": 2
+          }
+        ]
+      },
+      {
+        "name": "Block 2",
+        "input_channels": 64,
+        "output_channels": 128,
+        "spatial_reduction": 2,
+        "feature_map_sizes": {
+          "input": 224,
+          "output": 56
+        },
+        "parameters": 73984,
+        "layer_details": [
+          {
+            "type": "Conv2d",
+            "in_channels": 64,
+            "out_channels": 128,
+            "kernel_size": 3,
+            "padding": 1,
+            "parameters": 73728
+          },
+          {
+            "type": "BatchNorm2d",
+            "num_features": 128,
+            "parameters": 256
+          },
+          {
+            "type": "ReLU"
+          },
+          {
+            "type": "MaxPool2d",
+            "kernel_size": 2,
+            "stride": 2
+          }
+        ]
+      },
+      {
+        "name": "Block 3",
+        "input_channels": 128,
+        "output_channels": 256,
+        "spatial_reduction": 2,
+        "feature_map_sizes": {
+          "input": 224,
+          "output": 28
+        },
+        "parameters": 295424,
+        "layer_details": [
+          {
+            "type": "Conv2d",
+            "in_channels": 128,
+            "out_channels": 256,
+            "kernel_size": 3,
+            "padding": 1,
+            "parameters": 294912
+          },
+          {
+            "type": "BatchNorm2d",
+            "num_features": 256,
+            "parameters": 512
+          },
+          {
+            "type": "ReLU"
+          },
+          {
+            "type": "MaxPool2d",
+            "kernel_size": 2,
+            "stride": 2
+          }
+        ]
+      },
+      {
+        "name": "Block 4",
+        "input_channels": 256,
+        "output_channels": 512,
+        "spatial_reduction": 2,
+        "feature_map_sizes": {
+          "input": 224,
+          "output": 14
+        },
+        "parameters": 1180672,
+        "layer_details": [
+          {
+            "type": "Conv2d",
+            "in_channels": 256,
+            "out_channels": 512,
+            "kernel_size": 3,
+            "padding": 1,
+            "parameters": 1179648
+          },
+          {
+            "type": "BatchNorm2d",
+            "num_features": 512,
+            "parameters": 1024
+          },
+          {
+            "type": "ReLU"
+          },
+          {
+            "type": "MaxPool2d",
+            "kernel_size": 2,
+            "stride": 2
+          }
+        ]
+      }
+    ],
+    "fc_layers": {
+      "input_dim": 512,
+      "hidden_dim": 512,
+      "output_dim": 6,
+      "parameters": 265734
+    },
+    "summary": {
+      "total_parameters": 1817670,
+      "trainable_parameters": 1817670,
+      "non_trainable_parameters": 0,
+      "model_size_mb": 6.933860778808594
+    }
+  },
+  "receptive_fields": {
+    "Block 1 (after Conv)": 3,
+    "Block 2 (after Conv)": 7,
+    "Block 3 (after Conv)": 15,
+    "Block 4 (after Conv)": 31
+  },
+  "training_config": {
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "num_epochs": 50,
+    "optimizer": "Adam",
+    "weight_decay": 0.0001,
+    "dropout_rate": 0.5,
+    "early_stopping_patience": 10,
+    "model_name": "custom_cnn"
+  },
+  "convergence_info": {
+    "best_accuracy": 70.96774193548387,
+    "epochs_to_90_percent": 17,
+    "epochs_to_95_percent": 29,
+    "total_epochs": 39,
+    "final_accuracy": 58.87096774193548
+  }
+}

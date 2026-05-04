@@ -1,0 +1,23 @@
+{
+  "custom_cnn": {
+    "best_accuracy": 70.96774193548387,
+    "final_accuracy": 58.87096774193548,
+    "training_time_minutes": 33.87392431100209,
+    "total_epochs": 39,
+    "epochs_to_90_percent": 17,
+    "epochs_to_95_percent": 29,
+    "total_parameters": 1.81767,
+    "model_size_mb": 6.933860778808594
+  },
+  "resnet50": {
+    "best_accuracy": 97.58064516129032,
+    "final_accuracy": 94.35483870967742,
+    "training_time_minutes": 11.77316644191742,
+    "total_epochs": 12,
+    "epochs_to_90_percent": 1,
+    "epochs_to_95_percent": 1,
+    "total_parameters": 23.520326,
+    "trainable_parameters": 22075398,
+    "model_size_mb": 89.7229232788086
+  }
+}

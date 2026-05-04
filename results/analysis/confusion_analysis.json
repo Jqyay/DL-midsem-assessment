@@ -1,0 +1,96 @@
+{
+  "confusion_matrix": [
+    [
+      15.0,
+      2.0,
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      24.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      18.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      21.0,
+      0.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.0,
+      2.0,
+      0.0,
+      15.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      20.0
+    ]
+  ],
+  "top_confusions": [
+    {
+      "true_class": "Roti Canai",
+      "pred_class": "Nasi Lemak",
+      "count": 2,
+      "proportion": 0.10526315789473684
+    },
+    {
+      "true_class": "Char Kuay Teow",
+      "pred_class": "Roti Canai",
+      "count": 2,
+      "proportion": 0.1
+    },
+    {
+      "true_class": "Char Kuay Teow",
+      "pred_class": "Teh Tarik",
+      "count": 2,
+      "proportion": 0.1
+    },
+    {
+      "true_class": "Hokkien Mee",
+      "pred_class": "Char Kuay Teow",
+      "count": 2,
+      "proportion": 0.09090909090909091
+    },
+    {
+      "true_class": "Roti Canai",
+      "pred_class": "Teh Tarik",
+      "count": 1,
+      "proportion": 0.05263157894736842
+    },
+    {
+      "true_class": "Roti Canai",
+      "pred_class": "Hokkien Mee",
+      "count": 1,
+      "proportion": 0.05263157894736842
+    },
+    {
+      "true_class": "Char Kuay Teow",
+      "pred_class": "Hokkien Mee",
+      "count": 1,
+      "proportion": 0.05
+    }
+  ]
+}

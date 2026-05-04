@@ -1,0 +1,38 @@
+{
+  "Char Kuay Teow": {
+    "accuracy": 0.75,
+    "error_rate": 0.25,
+    "total_samples": 20,
+    "misclassified": 5
+  },
+  "Roti Canai": {
+    "accuracy": 0.7894736842105263,
+    "error_rate": 0.21052631578947367,
+    "total_samples": 19,
+    "misclassified": 4
+  },
+  "Hokkien Mee": {
+    "accuracy": 0.9090909090909091,
+    "error_rate": 0.09090909090909094,
+    "total_samples": 22,
+    "misclassified": 2
+  },
+  "Nasi Lemak": {
+    "accuracy": 1.0,
+    "error_rate": 0.0,
+    "total_samples": 24,
+    "misclassified": 0
+  },
+  "Teh Tarik": {
+    "accuracy": 1.0,
+    "error_rate": 0.0,
+    "total_samples": 18,
+    "misclassified": 0
+  },
+  "Durian": {
+    "accuracy": 1.0,
+    "error_rate": 0.0,
+    "total_samples": 21,
+    "misclassified": 0
+  }
+}

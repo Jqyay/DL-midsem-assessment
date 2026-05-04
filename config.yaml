@@ -1,0 +1,64 @@
+# CNN Image Classifier Configuration
+
+# Dataset paths
+dataset:
+  raw_path: "data/raw"
+  processed_path: "data/processed"
+  splits_path: "data/splits"
+  num_classes: 6
+  train_split: 0.7
+  val_split: 0.15
+  test_split: 0.15
+
+# Data augmentation
+augmentation:
+  enabled: true
+  rotation_degrees: 15
+  horizontal_flip: true
+  brightness_factor: 0.2
+  contrast_factor: 0.2
+  affine_degrees: 10
+  affine_translate: [0.1, 0.1]
+  affine_scale: [0.8, 1.2]
+
+# Image preprocessing
+preprocessing:
+  input_size: 224
+  normalize_mean: [0.485, 0.456, 0.406]
+  normalize_std: [0.229, 0.224, 0.225]
+
+# Training hyperparameters - Custom CNN
+custom_cnn:
+  batch_size: 32
+  learning_rate: 0.001
+  num_epochs: 50
+  optimizer: "Adam"
+  weight_decay: 0.0001
+  dropout_rate: 0.5
+  early_stopping_patience: 10
+  model_name: "custom_cnn"
+
+# Training hyperparameters - ResNet-50
+transfer_learning:
+  batch_size: 32
+  learning_rate: 0.0001
+  num_epochs: 30
+  optimizer: "Adam"
+  weight_decay: 0.0001
+  freeze_backbone: true
+  unfreeze_layers: ["layer3", "layer4"]
+  early_stopping_patience: 8
+  model_name: "resnet50_finetuned"
+
+# Logging and checkpoints
+training:
+  save_checkpoint_every: 5
+  log_every: 10
+  device: "cuda"  # or "cpu"
+  seed: 42
+
+# Paths for results
+output:
+  models_dir: "results/models"
+  logs_dir: "results/logs"
+  analysis_dir: "results/analysis"
